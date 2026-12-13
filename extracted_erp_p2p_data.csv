@@ -1,0 +1,5 @@
+po_number,po_date,vendor_id,vendor_name,po_amount,currency,created_by_user,approved_by_user,approval_limit,invoice_number,payment_status
+PO-2026-8841,2026-12-01,V-409,Al-Noor Supplies Co.,49500.0,EGP,emp_105,mgr_202,50000.0,INV-9921,Paid
+PO-2026-8842,2026-12-01,V-409,Al-Noor Supplies Co.,49000.0,EGP,emp_105,mgr_202,50000.0,INV-9922,Paid
+PO-2026-8843,2026-12-03,V-112,Delta Tech Solutions,15000.0,EGP,emp_108,mgr_202,50000.0,INV-9925,Paid
+PO-2026-8844,2026-12-05,V-305,Horizon Logistics,32000.0,EGP,mgr_202,mgr_202,50000.0,INV-9930,Pending
